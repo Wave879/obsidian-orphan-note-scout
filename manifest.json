@@ -1,0 +1,9 @@
+{
+    "id":  "orphan-note-scout",
+    "name":  "Orphan Note Scout",
+    "version":  "0.1.0",
+    "minAppVersion":  "1.5.0",
+    "description":  "Find notes with no incoming internal links.",
+    "author":  "Wave879",
+    "isDesktopOnly":  false
+}
